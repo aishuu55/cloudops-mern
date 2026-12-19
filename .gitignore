@@ -1,0 +1,35 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+.DS_Store
+
+.mongodb/
+*.pem
+*.key
+# Local database storage and dumps
+mongo-data/
+mongodb-data/
+data/db/
+dump/
+*.wt
+WiredTiger*
+mongod.lock
+*.bson
+*.archive
+# Local tooling and temporary files
+.vscode/
+.idea/
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.log.*
+*.pfx
+*.p12
+.npmrc
